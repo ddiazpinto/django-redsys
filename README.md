@@ -196,7 +196,7 @@ response.is_refunded()
 | Version | 1.0.1 |
 | Django | 5.2 LTS, 6.0 and 6.1 |
 | Python | 3.10 to 3.15 (Django 6.0 and later need 3.12) |
-| python-redsys | 2.2 and later |
+| python-redsys | 2.2.1 and later |
 
 Upgrading from 0.4: [`docs/migration-0.4-to-1.0.md`](https://github.com/ddiazpinto/django-redsys/blob/master/docs/migration-0.4-to-1.0.md).
 
