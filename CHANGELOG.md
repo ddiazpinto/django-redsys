@@ -4,6 +4,14 @@ All notable changes to this project. Format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-06
+
+The code is the same as 1.0.1; the python-redsys requirement changes.
+
+### Added
+
+- Coverage badge in the README.
+
 ### Security
 
 - Requires python-redsys 2.2.1 or later (was 2.2). Before 2.2.1, python-redsys validated the fields of a payload posted to the notification URL before checking its signature: deeply nested JSON could exhaust a small thread stack and crash the process (Python 3.12 and 3.13 with a 1 MiB thread stack), beyond the reach of the view's `SuspiciousOperation` handling. See the [python-redsys 2.2.1 changelog](https://github.com/ddiazpinto/python-redsys/blob/master/CHANGELOG.md#221---2026-11-14).
