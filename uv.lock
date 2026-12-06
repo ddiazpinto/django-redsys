@@ -565,7 +565,7 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "django", specifier = ">=5.2" },
-    { name = "python-redsys", specifier = ">=2.2" },
+    { name = "python-redsys", specifier = ">=2.2.1" },
 ]
 
 [package.metadata.requires-dev]
@@ -867,15 +867,15 @@ wheels = [
 
 [[package]]
 name = "python-redsys"
-version = "2.2.0"
+version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a0/dc/857376a130e690479c58b0e4826b8e0bec9d6216c10f26be6ba8ee4b421c/python_redsys-2.2.0.tar.gz", hash = "sha256:9a1220a83fd83e747440fe351c913259519d9d113ecfc6748f66fdb16ad9273d", size = 98222, upload-time = "2026-11-07T21:12:06.206Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/13/f8/06e7d9d3e0607adfa6707face2c1c76f7f4e0d953d08b8b5edf72dbec356/python_redsys-2.3.0.tar.gz", hash = "sha256:8b0591a0d3ff85194d23d64399687cca6c6edcdd1a83bdc964cbef315cc8cdfc", size = 107544, upload-time = "2026-12-06T03:34:59.535Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2e/a9/2a0b92d4a3074399d72bf12eeb39416ac4f0bf8d42bd27f4c5a909505319/python_redsys-2.2.0-py3-none-any.whl", hash = "sha256:b39647f1d52be041b298988fa859feebc21add2e1524702faad9a74dcde48fbb", size = 82793, upload-time = "2026-11-07T21:12:04.921Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/b3/83882ecad263da1276fb26aaa62c994cac4916c6495456a0c31c8a9bf7c5/python_redsys-2.3.0-py3-none-any.whl", hash = "sha256:11f2a2dc4b2dd54215451165eb9d46541a58bcb41e9e71451a248bddeb0c32f7", size = 88170, upload-time = "2026-12-06T03:34:58.419Z" },
 ]
 
 [[package]]
